@@ -1,0 +1,23 @@
+artifact_path: /Users/ammar/Documents/repo/robotics/ml-project/mlruns/1/models/m-d20c3570bb164dffa5e6a316f65f41e6/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.15.0
+model_id: m-d20c3570bb164dffa5e6a316f65f41e6
+model_size_bytes: 689801
+model_uuid: m-d20c3570bb164dffa5e6a316f65f41e6
+prompts: null
+run_id: f20530a287b8431491540e16d7592d12
+utc_time_created: '2026-08-01 23:20:55.236024'

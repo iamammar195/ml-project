@@ -1,0 +1,20 @@
+cmd: python src/feature_engineering.py
+deps:
+- path: config/paths_config.py
+  hash: md5
+  md5: d270490fca5c5cb4b27a99bc8e389c63
+  size: 699
+- path: src/feature_engineering.py
+  hash: md5
+  md5: 239248edf0972a9b6b02a3e32c4bdf0d
+  size: 10137
+- path: utils/helpers.py
+  hash: md5
+  md5: c7de16025ee553cb0ade29483476eee5
+  size: 328
+outs:
+- path: artifacts/engineered_data
+  hash: md5
+  md5: 48bccd3ed57b4a11b0b6624096be108e.dir
+  size: 2602141
+  nfiles: 1

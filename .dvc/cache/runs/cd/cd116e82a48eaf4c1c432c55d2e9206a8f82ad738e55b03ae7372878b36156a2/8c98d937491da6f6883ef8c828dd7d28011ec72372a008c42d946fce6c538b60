@@ -1,0 +1,16 @@
+cmd: python src/data_ingestion.py
+deps:
+- path: config/paths_config.py
+  hash: md5
+  md5: 0d319e56dfe5d504f60b44a043475d5f
+  size: 699
+- path: src/data_ingestion.py
+  hash: md5
+  md5: 005481c0b2546565fac28232061004d6
+  size: 1799
+outs:
+- path: artifacts/ingested_data
+  hash: md5
+  md5: 6f539d0e3e08ee54877498dbdbbbdaff.dir
+  size: 12054472
+  nfiles: 2

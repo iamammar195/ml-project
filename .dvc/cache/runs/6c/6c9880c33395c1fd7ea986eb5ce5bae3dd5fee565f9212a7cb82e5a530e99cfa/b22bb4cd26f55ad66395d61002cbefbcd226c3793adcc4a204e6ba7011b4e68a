@@ -1,0 +1,16 @@
+cmd: python src/model_training.py
+deps:
+- path: config/paths_config.py
+  hash: md5
+  md5: d270490fca5c5cb4b27a99bc8e389c63
+  size: 699
+- path: src/model_training.py
+  hash: md5
+  md5: 24d7a56e81971d39213f99f762ba8935
+  size: 5190
+outs:
+- path: artifacts/models
+  hash: md5
+  md5: a74f149895a9c25504fa4e9e6acca32c.dir
+  size: 689988
+  nfiles: 1

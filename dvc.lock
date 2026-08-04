@@ -1,0 +1,74 @@
+schema: '2.0'
+stages:
+  data_ingestion:
+    cmd: python src/data_ingestion.py
+    deps:
+    - path: config/paths_config.py
+      hash: md5
+      md5: d270490fca5c5cb4b27a99bc8e389c63
+      size: 699
+    - path: src/data_ingestion.py
+      hash: md5
+      md5: 005481c0b2546565fac28232061004d6
+      size: 1799
+    outs:
+    - path: artifacts/ingested_data
+      hash: md5
+      md5: 6f539d0e3e08ee54877498dbdbbbdaff.dir
+      size: 12054472
+      nfiles: 2
+  data_processing:
+    cmd: python src/data_processing.py
+    deps:
+    - path: config/paths_config.py
+      hash: md5
+      md5: d270490fca5c5cb4b27a99bc8e389c63
+      size: 699
+    - path: src/data_processing.py
+      hash: md5
+      md5: dd618f35f87af2dfeb6adf2a4e38c3a6
+      size: 3816
+    outs:
+    - path: artifacts/processed_data
+      hash: md5
+      md5: 5d51a46f87b2987d51e5286067ea077e.dir
+      size: 8969264
+      nfiles: 1
+  feature_engineering:
+    cmd: python src/feature_engineering.py
+    deps:
+    - path: config/paths_config.py
+      hash: md5
+      md5: d270490fca5c5cb4b27a99bc8e389c63
+      size: 699
+    - path: src/feature_engineering.py
+      hash: md5
+      md5: 239248edf0972a9b6b02a3e32c4bdf0d
+      size: 10137
+    - path: utils/helpers.py
+      hash: md5
+      md5: c7de16025ee553cb0ade29483476eee5
+      size: 328
+    outs:
+    - path: artifacts/engineered_data
+      hash: md5
+      md5: 48bccd3ed57b4a11b0b6624096be108e.dir
+      size: 2602141
+      nfiles: 1
+  model_training:
+    cmd: python src/model_training.py
+    deps:
+    - path: config/paths_config.py
+      hash: md5
+      md5: d270490fca5c5cb4b27a99bc8e389c63
+      size: 699
+    - path: src/model_training.py
+      hash: md5
+      md5: 24d7a56e81971d39213f99f762ba8935
+      size: 5190
+    outs:
+    - path: artifacts/models
+      hash: md5
+      md5: a74f149895a9c25504fa4e9e6acca32c.dir
+      size: 689988
+      nfiles: 1

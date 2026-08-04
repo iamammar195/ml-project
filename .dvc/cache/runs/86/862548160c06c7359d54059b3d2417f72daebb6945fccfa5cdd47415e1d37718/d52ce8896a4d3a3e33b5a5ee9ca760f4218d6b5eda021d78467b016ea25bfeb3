@@ -1,0 +1,16 @@
+cmd: python src/data_processing.py
+deps:
+- path: config/paths_config.py
+  hash: md5
+  md5: 0d319e56dfe5d504f60b44a043475d5f
+  size: 699
+- path: src/data_processing.py
+  hash: md5
+  md5: dd618f35f87af2dfeb6adf2a4e38c3a6
+  size: 3816
+outs:
+- path: artifacts/processed_data
+  hash: md5
+  md5: 5d51a46f87b2987d51e5286067ea077e.dir
+  size: 8969264
+  nfiles: 1
